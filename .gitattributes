@@ -1,0 +1,4 @@
+# Keep the exact tested PowerShell bytes (including line endings).
+*.ps1 -text
+*.md text eol=lf
+SHA256SUMS text eol=lf

@@ -1,0 +1,16 @@
+# Local machine evidence and downloaded packages
+*.log
+*.csv
+*.zip
+*.msi
+*.exe
+*.dll
+*.bak
+.env
+.env.*
+RMM-PHPRemediation/
+PHPInvestigationSummary/
+status.txt
+quarantine.xml
+applicationHost.config
+redacted-reports/
